@@ -1,3 +1,4 @@
-# Hello teacher
+# Hello, teacher
 
-## *I hope my lab is correct :)*
+## 
+*I hope my lab is correct :)*
